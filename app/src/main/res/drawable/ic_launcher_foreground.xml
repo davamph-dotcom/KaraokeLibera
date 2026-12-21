@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- microfono karaoke -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,18a11,11 0,0 1,11 11v17a11,11 0,0 1,-22 0v-17a11,11 0,0 1,11 -11z"/>
+    <path android:fillColor="#E65100"
+        android:pathData="M47,30h14v4h-14zM47,38h14v4h-14z"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M35,42v6a19,19 0,0 0,38 0v-6"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M54,68v14M42,86h24"/>
+    <!-- antenne Android -->
+    <path android:strokeColor="#3DDC84" android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M32,24 L25,13 M76,24 L83,13"/>
+    <path android:fillColor="#3DDC84"
+        android:pathData="M24,12a3.4,3.4 0,1 0,0.1 0z M84,12a3.4,3.4 0,1 0,0.1 0z"/>
+</vector>

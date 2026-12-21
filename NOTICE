@@ -1,0 +1,12 @@
+KaraokeLibera — settima app della suite di Davide. Codice originale, GPL-3.0.
+- NewPipeExtractor v0.27.1 (ricerca/analisi YouTube): GPL-3.0,
+  github.com/TeamNewPipe/NewPipeExtractor (stessa licenza dell'app)
+- OkHttp (trasporto HTTP/cache progressiva): Apache-2.0,
+  square.github.io/okhttp
+- desugar_jdk_libs_nio (java.nio su minSdk < 33): GPL-2.0 con
+  eccezione classpath, progetto Android
+- ZXing core (QR): Apache-2.0, github.com/zxing/zxing
+- Jetpack Compose / Material 3: Apache-2.0
+- Testi sincronizzati: LRCLIB (lrclib.net), scaricati su richiesta, mai incorporati.
+- Google Cast NON incluso in v1 (SDK non disponibile nell'ambiente di build).
+- Sfondi Tech / Stile PS2 nerd: disegni originali, nessun asset Sony.
