@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.1] - 2026-12-24
+
+- Aggiornamenti OTA: sezione Aggiornamenti in Aspetto, controllo manuale via update.json, download con verifica SHA-256/package/firma e conferma Android (niente installazione silenziosa).
+
+
 ## [1.3.0] - 2026-12-21
 
 - Prima pubblicazione pubblica del codice sorgente su GitHub.

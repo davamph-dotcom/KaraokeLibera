@@ -82,7 +82,7 @@ questo sorgente deve usare la propria chiave.
 
 ## Pubblicazione GitHub
 
-- Versione corrente: **1.3.0**
+- Versione corrente: **1.3.1**
 - Storico delle versioni: [CHANGELOG.md](CHANGELOG.md)
 - Licenza: [GPL-3.0](LICENSE). Chi riusa o modifica il codice deve mantenere il progetto open source secondo i termini della licenza.
 - La chiave di firma e le sue password non sono incluse: per compilare una release occorre configurare una propria firma in `keystore.properties` (file escluso da Git).
